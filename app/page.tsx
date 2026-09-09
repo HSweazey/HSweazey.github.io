@@ -39,6 +39,11 @@ export default function Home() {
       images: ["guerilla1.png", "guerilla2.png", "guerilla3.png"]
     },
     {
+      title: "Aviation Investigative Dashboard for NASA LaRC",
+      description: "A collection of aviation accident and incident data from several open sources. This dashboard allows users to keyword search and filter through entries and thoroughly inspect associated text and metadata.",
+      tags: ["Python", "Statistics", "Dashboard", "Data Processing", "NLP"]
+    },
+    {
       title: "Christmas Movie Picker",
       description: "A Python-based web application designed to randomly select a holiday movie to watch from a set database of movies.",
       tags: ["Python", "Web Development", "App"],
