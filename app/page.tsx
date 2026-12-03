@@ -1,4 +1,5 @@
 import ProjectCard from '../components/ProjectCard';
+import ProjectCarousel from '../components/ProjectCarousel';
 
 export default function Home() {
   const projects = [
@@ -86,7 +87,15 @@ export default function Home() {
         <h2 className="text-2xl font-bold text-gray-900 mb-8 border-b-2 border-blue-500 inline-block pb-2">
           Projects Portfolio
         </h2>
-        
+
+      {/* Carousel */}
+      <div className="mb-12">
+        <ProjectCarousel projects={projects} />
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+</div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
             <ProjectCard 
