@@ -44,6 +44,13 @@ export default function Home() {
       tags: ["Python", "Statistics", "Dashboard", "Data Processing", "NLP"]
     },
     {
+      title: "Virginia Quality-of-Life Dashboard",
+      description: "A dashboard analyzing quality-of-life indicators across Virginia, including health, education, and economic factors.",
+      tags: ["Python", "Data Visualization", "Statistics", "Dash"],
+      link: "https://github.com/HSweazey/Virginia-Exploratory-Dashboard",
+      demoLink: "https://virginia-exploratory-dashboard.onrender.com/"
+    },
+    {
       title: "Christmas Movie Picker",
       description: "A Python-based web application designed to randomly select a holiday movie to watch from a set database of movies.",
       tags: ["Python", "Web Development", "App"],
