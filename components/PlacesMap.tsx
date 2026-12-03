@@ -58,6 +58,12 @@ const myLocations = [
     city: "Yorktown, VA",
     position: [37.2388, -76.5097] as [number, number],
     details: "Another departure from what I am used to, but living in the birthplace of America is a cool thing to put on the resume."
+  },
+  {
+    id: 10,
+    city: "Charlottesville, VA",
+    position: [38.0293, -78.4767] as [number, number],
+    details: "Where I currently attend the University of Virginia! It's got a little bit of everything and I get to check off attending another one of Jefferson's schools off my bucket list."
   }
 ];
 
@@ -72,8 +78,8 @@ export default function PlacesMap() {
         style={{ height: '100%', width: '100%' }}
       >
         <TileLayer
-          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
-          url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
+          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+          url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
         
         {myLocations.map((loc) => (

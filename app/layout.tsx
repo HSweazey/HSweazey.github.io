@@ -19,7 +19,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${inter.className} bg-gray-50`}>
         
-        <div className="max-w-5xl mx-auto pt-12 px-6">
+        <div className="max-w-7xl mx-auto pt-12 px-6">
           
           {/* 1. The New Global Dark Blue Header */}
           <header className="bg-[#2c3e5d] text-white p-10 rounded-t-xl shadow-sm">
